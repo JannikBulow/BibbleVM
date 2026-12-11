@@ -14,7 +14,8 @@ namespace bibblevm {
     }
 
     VM::~VM() {
-        this->exit(); // using this-> because exit is also a c function and idk how ts works
+        //this->exit(); // using this-> because exit is also a c function and idk how ts works
+        //TODO: fix this. the vm breaks when this is called at normal process exit but it's also good to have in an embedded vm getting released automatically
     }
 
     String VM::describeOSResult(os_result res) {
